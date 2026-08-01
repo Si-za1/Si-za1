@@ -8,8 +8,7 @@ Trying to become the woman I keep imagining.
 
 Documenting everything along the way.
 
-↓ Read my notes
-https://www.sizaadhikari.com.np/notes-in-public/my_notes/
+
 
 ---
 
