@@ -1,32 +1,39 @@
-# Siza Adhikari  
-**Data Engineer (AI)** 🤖 ✨  
-*"Your Ikigai lies at what you’re good at and what you love doing."*  
+# Hi, I'm Siza.
 
-### 🔧 **Toolbox**  
-- **Code:** Python, SQL, NoSQL (Pinecone, ChromaDB, Qdrant), PSQL/pgAdmin  
-- **Cloud:** AWS, 
-- **Tools:** Git, FastAPI, Pandas, NumPy, VS Code, Colab  
+**Engineer by profession. Creator by passion.**
 
-### 🌱 **Currently**  
-- Building AI/LLM systems @ Leapfrog Technology  
-- Learning: Data Engineering + GenAI real-world magic 
-- Researching: LLMs & cutting-edge AI
+Currently building AI systems while learning how to build products people genuinely love.
 
-### **Research Interests: Trust, Safety, and Ethics in Clinical AI**
-- #### Conversational AI Safety and PHI De-identification :
-Where I can work implement to tackle the existential safety threat of **Protected Health Information (PHI) leakage** in interactive clinical systems, adhering to strict compliance standards (e.g., HIPAA).|
+Trying to become the woman I keep imagining.
 
-- #### Trustworthy Clinical LLM Evaluation & Governance : 
-Where I can focus on operationalizing AI ethics rules—Fairness, Privacy, Transparency, and Safety—into quantitative, deployable metrics.
+Documenting everything along the way.
 
+↓ Read my notes
+https://www.sizaadhikari.com.np/notes-in-public/my_notes/
 
-### 🎯 **Projects**  
-- [GitHub](https://github.com/Si-za1)
+---
 
-### 🍕 **Fun Fact**  
-Pizza is a *circle* made of *triangles*, served in a *square* box.
+### Currently interested in
 
-**📫 Connect with Me:**  
-[LinkedIn](https://www.linkedin.com/in/siza-adhikari-2a9574199/) | [Medium](https://starter-startler.medium.com/) | [X](https://x.com/Starterstartler)
+* Large Language Models
+* AI Engineering
+* Data Engineering
+* Trustworthy AI
 
-**Be blessed with Miracles❤️**
+---
+
+### Tech
+
+**Languages**
+Python • SQL
+
+**AI & Data**
+FastAPI • Pandas • NumPy • Pinecone • ChromaDB • Qdrant
+
+**Cloud & Tools**
+AWS • Git • PostgreSQL • VS Code
+
+---
+
+☕ **Support my work**
+https://buymeacoffee.com/flgzgfniyv
