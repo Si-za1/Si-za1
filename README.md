@@ -12,23 +12,12 @@ Documenting everything along the way.
 
 ### Currently interested in
 
+* Developer Advocate Roles
+* Tech Content Creation 
 * Large Language Models
 * AI Engineering
 * Data Engineering
 * Trustworthy AI
-
----
-
-### Tech
-
-**Languages**
-Python • SQL
-
-**AI & Data**
-FastAPI • Pandas • NumPy • Vector Databases
-
-**Cloud & Tools**
-AWS • Git • PostgreSQL • VS Code
 
 ---
 
