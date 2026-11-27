@@ -1,4 +1,4 @@
-# Hi, I'm Siza.
+# Hi, I'm Siza A.
 
 **Engineer by profession. Creator by passion.**
 
@@ -7,8 +7,6 @@ Currently building AI systems while learning how to build products people genuin
 Trying to become the woman I keep imagining.
 
 Documenting everything along the way.
-
-
 
 ---
 
@@ -27,7 +25,7 @@ Documenting everything along the way.
 Python • SQL
 
 **AI & Data**
-FastAPI • Pandas • NumPy • Pinecone • ChromaDB • Qdrant
+FastAPI • Pandas • NumPy • Vector Databases
 
 **Cloud & Tools**
 AWS • Git • PostgreSQL • VS Code
@@ -36,3 +34,8 @@ AWS • Git • PostgreSQL • VS Code
 
 ☕ **Support my work**
 https://buymeacoffee.com/flgzgfniyv
+
+**Follow me at your favorite media** 
+#### Youtube : https://www.youtube.com/@thedata_aiengineer 
+#### Substack : https://open.substack.com/pub/thedataaiengineer
+#### Insta : https://www.instagram.com/hey.sizaa?gwpx=am9ncDF0Y2hweDE1&utm_source=qr
